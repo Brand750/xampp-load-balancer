@@ -11,7 +11,9 @@ Browser ──▶ Load balancer┼──▶ Server 2  (C:\xampp-server2, :8082)
 
 ## Demo
 
-[▶ Watch the demo video](demo/load-balancer-demo.mp4) (12 s, recorded 14 Oct 2025): the address stays on `http://localhost/`, and each refresh is answered by a different backend, Server 1 → Server 3 → Server 2.
+https://github.com/user-attachments/assets/00e34950-dacb-46bd-8b0c-3a0afe5e52e7
+
+Recorded 14 Oct 2025 (12 s): the address stays on `http://localhost/`, and each refresh is answered by a different backend, Server 1 → Server 3 → Server 2. The file is also in [`demo/load-balancer-demo.mp4`](demo/load-balancer-demo.mp4).
 
 ## How it works
 
