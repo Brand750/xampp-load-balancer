@@ -9,6 +9,10 @@ Browser ──▶ Load balancer┼──▶ Server 2  (C:\xampp-server2, :8082)
             mod_proxy_balancer, round-robin by request
 ```
 
+## Demo
+
+[▶ Watch the demo video](demo/load-balancer-demo.mp4) (12 s, recorded 14 Oct 2025): the address stays on `http://localhost/`, and each refresh is answered by a different backend, Server 1 → Server 3 → Server 2.
+
 ## How it works
 
 - `mod_proxy_balancer` defines a cluster `balancer://mycluster` with the three backends as members.
@@ -24,6 +28,7 @@ load-balancer/balancer.conf             block added to the end of C:\xampp\apach
 load-balancer/required-modules.conf     modules that must be enabled on the balancer
 backend-servers/server1..3/index.html   test page for each backend
 backend-servers/server-config-changes.md  what changes in each backend's httpd.conf
+demo/load-balancer-demo.mp4             screen recording of the balancer in action
 ```
 
 ## Setup
